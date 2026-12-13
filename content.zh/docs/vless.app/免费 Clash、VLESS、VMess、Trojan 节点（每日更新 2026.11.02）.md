@@ -1,5 +1,5 @@
 ---
-title: "免费 Clash、VLESS、VMess、Trojan 节点（每日更新 2026.12.03）"
+title: "免费 Clash、VLESS、VMess、Trojan 节点（每日更新 2026.12.13）"
 description: "每日更新免费 Clash、VLESS、VMess、Trojan、Shadowsocks 节点，支持 Clash Verge Rev、Mihomo、v2rayN、Shadowrocket、Stash、Hiddify 等客户端。无需注册，复制订阅即可使用。"
 keywords:
   - 免费Clash节点
@@ -16,7 +16,7 @@ keywords:
 weight: 5
 ---
 
-# 免费 Clash、VLESS、VMess、Trojan 节点（2026.12.03 更新）
+# 免费 Clash、VLESS、VMess、Trojan 节点（2026.12.13 更新）
 
 正在寻找**免费 Clash 节点**或**免费 VLESS 节点**？
 
@@ -57,16 +57,15 @@ https://sod2.psjch.xyz/yaml/free.yaml
 ## V2Ray 通用订阅
 
 ```text
-vless://2acc3742-c568-11f1-9902-a337233c6cda@fr5.wizard.select:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=fr5.wizard.select&fp=chrome&pbk=uqLRHVERHP974FJk39ltiV8pkcGAWYKJfOJ1nMALahU&sid=984f&spx=%2F8k3TDsPnYUrkk2v&type=tcp&headerType=none#%F0%9F%87%AA%F0%9F%87%AAEE%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A%E4%B8%A8yoyapai.com
-vless://c6e3c24c-ce20-4ad5-8c8c-68cb05890ea8@93.188.184.150:443?encryption=none&security=reality&sni=ru-1-2.unturned-rust-dead.lol&fp=random&pbk=aYz4_13W8gtAXGBrWeqJXtExahAJ9kUPDapqeyAlYCk&type=grpc&authority=&serviceName=ru-api&mode=gun#%F0%9F%87%B7%F0%9F%87%BARU%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%A8yoyapai.com
-vless://3fcec4e4-a674-44d2-8cae-c253cec43b9c@ns.l90909l.vip:2096?encryption=none&security=reality&sni=id.vk.com&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=grpc&authority=&serviceName=vless-grpc-reality&mode=gun#%F0%9F%87%A8%F0%9F%87%AD%E7%91%9E%E5%A3%AB%E4%B8%A8yoyapai.com
-vless://3536e1fa-0850-44d1-b123-925ce12476cf@dey.lnmarketplace.net:443?encryption=none&security=tls&sni=dey.lnmarketplace.net&alpn=h2&type=xhttp&host=dey.lnmarketplace.net&path=%2Fkavir&mode=stream-one&extra=%7B%22noGRPCHeader%22%3Atrue%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%226%22%2C%22hKeepAlivePeriod%22%3A12%7D%2C%22headers%22%3A%7B%22User-Agent%22%3A%22Mozilla%2F5.0%28WindowsNT10.0%3BWin64%3Bx64%29AppleWebKit%2F537.36%28KHTML%2ClikeGecko%29Chrome%2F101.0.4951.67Safari%2F537.36%22%7D%7D#%F0%9F%87%BA%F0%9F%87%B8%E7%BE%8E%E5%9B%BD%E4%B8%A8yoyapai.com
-vless://3536e1fa-0850-44d1-b123-925ce12476cf@dey.lnmarketplace.net:443?encryption=none&security=tls&sni=dey.lnmarketplace.net&fp=chrome&type=xhttp&host=dey.lnmarketplace.net&path=%2Fkavir&mode=stream-one#%F0%9F%87%A9%F0%9F%87%AADE%E5%BE%B7%E5%9B%BD%E4%B8%A8yoyapai.com
-vless://2f35965a-9a9b-45fd-ba32-987296dfb6be@89.35.14.34:443?encryption=none&security=reality&sni=md5.univesalsrv.com&fp=firefox&pbk=99MRki6b93wC-hhDHe9yq3IXE3KtPGw4RkFAnpI-8gg&sid=aa9884f2982b7d3c&type=grpc&authority=&serviceName=app.v1.PushService&mode=gun#%F0%9F%87%B2%F0%9F%87%A9MD%E6%91%A9%E5%B0%94%E5%A4%9A%E7%93%A6%E4%B8%A8yoyapai.com
-vless://e3e876aa-589e-1dcb-e55f-6ff56d8d80f4@104.245.242.7:443?encryption=none&security=reality&sni=cdn.steamstatic.com&fp=chrome&pbk=3DYkxUg9fBA6cONioJOPrsklcMQEImEsurR6air4swo&type=xhttp&path=%2F&mode=auto#%F0%9F%87%BA%F0%9F%87%A6%E7%83%8F%E5%85%8B%E8%98%AD%E4%B8%A8yoyapai.com
-vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlx1RDgzQ1x1RERFRVx1RDgzQ1x1RERGN19JUl/kvIrmnJciLA0KICAiYWRkIjogIjk0LjE4Mi44OC42MSIsDQogICJwb3J0IjogIjIwNzgiLA0KICAiaWQiOiAiOGMyMDc2ODItZTAwNy00YTBkLTg4YTMtNjhiODYzOGIzZDEwIiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ0Y3AiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAiIiwNCiAgInBhdGgiOiAiIiwNCiAgInRscyI6ICIiLA0KICAic25pIjogIiIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICIiLA0KICAiaW5zZWN1cmUiOiAiMCIsDQogICJ2Y24iOiAiIiwNCiAgInBjcyI6ICIiDQp9
-trojan://2bcfbfba-b446-4ad5-93ad-72af9e008f61@blackshadow.dpdns.org:443?security=tls&sni=blackshadow.dpdns.org&type=ws&host=blackshadow.dpdns.org&path=%2F195.123.218.174-443#%E7%BE%8E%E5%9C%8B%E4%B8%A8yoyapai.com
-vless://1d16c6e0-1bbe-435b-b661-90043fee999c@155.248.168.35:18122?encryption=none&security=tls&sni=notls.lukongtou.eu.org&type=ws&host=notls.lukongtou.eu.org&path=Telegram-WangCai2%F0%9F%87%A8%F0%9F%87%B3#%F0%9F%87%AF%F0%9F%87%B5JP%E6%97%A5%E6%9C%AC%E4%B8%A8yoyapai.com
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.54:19999#تو کانال نتورلد نباشید قطع میشن@networld_vpn
+vless://ed7a68f5-c9df-4bb3-af62-b2ce1a6ac4b2@static.clainarenos.cfd:443?encryption=none&type=xhttp&security=reality&sni=static.clainarenos.cfd&pbk=bjUEgJEJGII1poH7xdOzwJUiohV-U9Ah4eaCwdlww1Y&sid=34dc63a6398292a3&fp=firefox&path=/cdn&mode=auto#Rose%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%20VLESS%20%7C%202926
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999?#%F0%9F%87%AE%F0%9F%87%B9IT%E6%84%8F%E5%A4%A7%E5%88%A9%E4%B8%A8yoyapai.com
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.54:19999#vpnbaz
+vless://64f59576-d568-4ef5-a041-83aad7f48f99@zerovpnn.duckdns.org:24445?type=xhttp&security=reality&path=/20bc1d07aa38&sni=www.microsoft.com&pbk=RNizoSeyTZa_4I0s2AxO651rITsFVK9BoAA9fvOorXA&sid=5643afdd2793a08c#Rose%20%7C%20%F0%9F%87%AB%F0%9F%87%AE%20FI%20%7C%20VLESS%20%7C%201712
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@196.242.10.27:443?encryption=none&fp=chrome&headerType=none&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&security=reality&sid=3c32e1d148f1b29c&sni=8d3887t.nl25.h1clayd.shop&type=tcp#Rose%20%7C%20%F0%9F%87%B3%F0%9F%87%B1%20NL%20%7C%20VLESS%20%7C%204432
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@cdn-usa.peregrine-sub.net:25323?&security=reality&flow=xtls-rprx-vision&pbk=MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4&sid=9b4f3c3936a17085&fp=ios&packet-encoding=xudp&sni=cdn-usa.peregrine-sub.net&type=tcp&headerType=none&host=cdn-usa.peregrine-sub.net&path=%2F#%F0%9F%87%AE%F0%9F%87%B7%20%E4%BC%8A%E6%9C%97%20%7C%20IRN
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.18:19999?#%E6%84%8F%E5%A4%A7%E5%88%A9%28yudou99.com%20%E7%8E%89%E8%B1%86%E5%88%86%E4%BA%AB%29
 ```
 
 适用于：
