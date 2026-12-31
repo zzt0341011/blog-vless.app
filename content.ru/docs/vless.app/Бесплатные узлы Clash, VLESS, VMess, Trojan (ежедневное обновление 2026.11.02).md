@@ -1,5 +1,5 @@
 ---
-title: "Бесплатные узлы Clash, VLESS, VMess, Trojan (ежедневное обновление 2026.12.22)"
+title: "Бесплатные узлы Clash, VLESS, VMess, Trojan (ежедневное обновление 2026.12.31)"
 description: "Ежедневно обновляемые бесплатные узлы Clash, VLESS, VMess, Trojan и Shadowsocks. Совместимы с Clash Verge Rev, Mihomo, v2rayN, Shadowrocket, Stash, Hiddify и другими клиентами. Регистрация не требуется — просто скопируйте ссылку подписки."
 keywords:
   - бесплатные узлы Clash
@@ -16,7 +16,7 @@ keywords:
 weight: 5
 ---
 
-# Бесплатные узлы Clash, VLESS, VMess, Trojan (обновлено 2026.12.22)
+# Бесплатные узлы Clash, VLESS, VMess, Trojan (обновлено 2026.12.31)
 
 Ищете **бесплатные узлы Clash** или **бесплатные узлы VLESS**?
 
@@ -57,13 +57,16 @@ https://sod2.psjch.xyz/yaml/free.yaml
 ## Универсальная подписка V2Ray
 
 ```text
-vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.104:443?type=tcp&security=reality&sni=anytype.io&flow=xtls-rprx-vision&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308&fp=chrome#DE%20-%20zhuhai.uk
-vmess://eyJ2IjogIjIiLCAicHMiOiAiVVNcdTMwMTBcdTlhZDhcdTkwMWZcdTgyODJcdTcwYjlcdWZmMWFodHRwczovL3ZpcC5hM2YueHl6XHUzMDExOCIsICJhZGQiOiAiMTczLjIzMi4xODIuNDQiLCAicG9ydCI6IDEyNzAsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJ0bHMiOiAidGxzIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJzbmkiOiAieG1maGxweS5jb20iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IGZhbHNlfQ==
-vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7hVU18yfDIuMU1CL3MiLCJhZGQiOiI3Ni45LjEwOS44IiwicG9ydCI6IjEyNzAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.204.147.52:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#DE%E3%80%90%E9%AB%98%E9%80%9F%E8%8A%82%E7%82%B9%EF%BC%9Ahttps%3A//vip.a3f.xyz%E3%80%915
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@15b171g.nl7.h1clayd.click:443?security=reality&type=grpc&mode=gun&serviceName=5b79e8a94241&packetEncoding=xudp&sni=15b171g.nl7.h1clayd.click&fp=chrome&sid=50a749f0eccb628c&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE#%F0%9F%87%B3%F0%9F%87%B1NL_2%7C1.0MB%2Fs
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.20.27:19999#%F0%9F%87%B2%F0%9F%87%BD%20%E5%A2%A8%E8%A5%BF%E5%93%A5%20%7C%20MEX
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7gg576O5Zu9IHwgVVNBIDE1IiwgImFkZCI6ICI0MC4yNy4yMTYuMzUiLCAicG9ydCI6IDEyNzAsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic25pIjogInhtZmhscHkuY29tIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlfQ==
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@47.87.184.200:443?#%F0%9F%87%A9%F0%9F%87%AA253722%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@48.102.143.203:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.oxaeprivett.online&fp=firefox&pbk=1dA7Af_xJu6uwN93twu_q7HJTfzc83y2Q5hD3VCdnwk&sid=a1b2c3d4e5f601&type=tcp&headerType=none#Rose%20%7C%20%F0%9F%87%B8%F0%9F%87%AA%20SE%20%7C%20VLESS%20%7C%202931
+vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@48.102.143.203:4443?encryption=none&security=reality&sni=www.oxaeprivett.online&fp=firefox&pbk=DxSgM5rGPzP8KtabXCW6gh6TVZa6hwg3KVM_7UKoVVo&sid=a1b2c3d4e5f602&type=xhttp&host=48.102.143.203&path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&mode=auto#Rose%20%7C%20%F0%9F%87%B8%F0%9F%87%AA%20SE%20%7C%20VLESS%20%7C%201783
+anytls://0324fbc29561@5641sdds.df6h451rh.xin:443?insecure=1&security=tls&sni=images.ctfassets.net&fp=chrome&type=tcp&headerType=none#%F0%9F%87%AD%F0%9F%87%B0_HK_%E9%A6%99%E6%B8%AF_IPV4
+vless://e82fb509-5254-438d-a724-cbc2c8e79adc@64.49.12.160:49449?encryption=mlkem768x25519plus.native.0rtt.O-TIwxkPQkMV1zt2_Hz9ilAvacsVWb_-p2rjU403YUg&security=reality&sni=firefox.com&fp=chrome&pbk=kLg4V-IvFJp4XgUXhRPhivNLEmcluGLvO4qjWoGkvAs&sid=72e9a40fc021f365&type=xhttp&host=firefox.com&path=%2F#Rose%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20VLESS%20%7C%203773
+vless://3780dae6-ebf2-4cc3-acd4-f894dd9cbbee@66.90.106.211:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=dash.syn2.online&fp=edge&pbk=2okfB1oMV1oQX1QZLbd_gQx4ZGtIDkP8KkELglZIBys&sid=accded3297&type=tcp&headerType=none#Rose%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20VLESS%20%7C%203546
+vless://63752397-93b6-4508-960e-d02af372e220@79.182.72.1:443?encryption=none&security=reality&sni=4d4f0et.ee5.safetunn.shop&fp=firefox&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&type=tcp&headerType=none&host=4d4f0et.ee5.safetunn.shop&path=%2F#Rose%20%7C%20%F0%9F%87%B3%F0%9F%87%B1%20NL%20%7C%20VLESS%20%7C%202678
+vless://63752397-93b6-4508-960e-d02af372e220@79.182.72.1:443?encryption=none&security=reality&sni=4d4f0et.ee5.safetunn.shop&fp=firefox&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&type=tcp&headerType=none&host=4d4f0et.ee5.safetunn.shop&path=%2F#%F0%9F%87%AA%F0%9F%87%AA%20%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A%20%7C%20EST
+vless://63752397-93b6-4508-960e-d02af372e220@79.182.72.1:443?encryption=none&security=reality&sni=4d4f0et.ee5.safetunn.shop&fp=chrome&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&type=tcp&headerType=none#vless-2149994384
+vless://70dbe40d-1974-49ab-a293-cf6063298321@80.66.79.158:443?encryption=none&security=reality&sni=90ac46t.msk1.safetunn.shop&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&headerType=none&host=90ac46t.msk1.safetunn.shop&path=%2F#Rose%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20RU%20%7C%20VLESS%20%7C%202679
 ```
 
 Совместима с:
